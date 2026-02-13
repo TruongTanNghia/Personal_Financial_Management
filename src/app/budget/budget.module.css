@@ -1,0 +1,241 @@
+.page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.pageHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.pageHeader h1 {
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-top: 4px;
+}
+
+.overviewCard {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 24px 32px;
+    background: linear-gradient(135deg, rgba(0, 212, 170, 0.08) 0%, rgba(108, 99, 255, 0.06) 100%);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-xl);
+    animation: slideUp 0.5s ease-out;
+}
+
+.overviewLeft {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.overviewLabel {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    display: block;
+}
+
+.overviewValues {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.overviewRight {
+    flex: 1;
+    max-width: 300px;
+}
+
+.overviewBar {
+    height: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.overviewFill {
+    height: 100%;
+    border-radius: var(--radius-full);
+    transition: width 1s ease;
+    animation: progressFill 1.5s ease;
+}
+
+.overviewPct {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    display: block;
+    text-align: right;
+    margin-top: 4px;
+}
+
+.budgetGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 16px;
+}
+
+.budgetCard {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.budgetCard:hover {
+    transform: translateY(-2px);
+}
+
+.budgetCard.over {
+    border-color: rgba(255, 107, 107, 0.3);
+}
+
+.budgetHeader {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.budgetIcon {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.budgetMeta {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.budgetName {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.budgetLimit {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.budgetActions {
+    display: flex;
+    gap: 4px;
+    opacity: 0;
+    transition: opacity var(--transition-fast);
+}
+
+.budgetCard:hover .budgetActions {
+    opacity: 1;
+}
+
+.editBtn,
+.delBtn {
+    width: 30px;
+    height: 30px;
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    transition: background var(--transition-fast);
+}
+
+.editBtn:hover {
+    background: rgba(71, 181, 255, 0.15);
+}
+
+.delBtn:hover {
+    background: rgba(255, 107, 107, 0.15);
+}
+
+.budgetProgress {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.progressBar {
+    height: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-full);
+    overflow: visible;
+    position: relative;
+}
+
+.progressFill {
+    height: 100%;
+    border-radius: var(--radius-full);
+    transition: width 1s ease;
+    animation: progressFill 1.5s ease;
+    position: relative;
+}
+
+.pengOnBar {
+    position: absolute;
+    right: -8px;
+    top: -10px;
+    font-size: 0.85rem;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.progressInfo {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+}
+
+.overPct {
+    color: var(--accent-expense);
+    font-weight: 600;
+}
+
+.budgetRemaining {
+    font-size: 0.8rem;
+}
+
+.remaining {
+    color: var(--accent-income);
+    font-weight: 500;
+}
+
+.exceeded {
+    color: var(--accent-expense);
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .pageHeader {
+        flex-direction: column;
+    }
+
+    .overviewCard {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .overviewRight {
+        max-width: 100%;
+    }
+
+    .budgetGrid {
+        grid-template-columns: 1fr;
+    }
+}

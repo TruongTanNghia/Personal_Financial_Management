@@ -1,0 +1,209 @@
+.page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.pageHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.pageHeader h1 {
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-top: 4px;
+}
+
+.totalCard {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 32px;
+    background: linear-gradient(135deg, rgba(255, 107, 107, 0.12) 0%, rgba(255, 179, 71, 0.06) 100%);
+    border: 1px solid rgba(255, 107, 107, 0.15);
+    border-radius: var(--radius-xl);
+    animation: slideUp 0.5s ease-out;
+}
+
+.totalLabel {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    display: block;
+}
+
+.totalValue {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--accent-expense);
+}
+
+.sectionTitle {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.categorySection {
+    padding: 24px;
+}
+
+.categorySection:hover {
+    transform: none;
+}
+
+.categoryList {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.catItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.catLeft {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+.catIcon {
+    width: 38px;
+    height: 38px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+.catInfo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.catName {
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+
+.catBar {
+    height: 6px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.catFill {
+    height: 100%;
+    border-radius: var(--radius-full);
+    transition: width 0.8s ease;
+    animation: progressFill 1s ease;
+}
+
+.catAmount {
+    font-family: var(--font-display);
+    font-weight: 700;
+    color: var(--accent-expense);
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+.listSection {
+    padding: 24px;
+}
+
+.listSection:hover {
+    transform: none;
+}
+
+.transactionList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.txItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: var(--radius-md);
+    transition: background var(--transition-fast);
+}
+
+.txItem:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.txIcon {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.txInfo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.txDesc {
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+
+.txCat {
+    font-size: 0.73rem;
+    color: var(--text-muted);
+}
+
+.txAmount {
+    font-family: var(--font-display);
+    font-weight: 700;
+    color: var(--accent-expense);
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .pageHeader {
+        flex-direction: column;
+    }
+
+    .totalCard {
+        flex-direction: column;
+        text-align: center;
+        gap: 16px;
+    }
+
+    .totalValue {
+        font-size: 1.5rem;
+    }
+}

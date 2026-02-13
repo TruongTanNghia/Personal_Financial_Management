@@ -1,0 +1,312 @@
+.page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.pageHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.pageHeader h1 {
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-top: 4px;
+}
+
+.headerActions {
+    display: flex;
+    gap: 10px;
+}
+
+/* Total Card */
+.totalCard {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 32px;
+    background: linear-gradient(135deg, rgba(78, 203, 113, 0.12) 0%, rgba(0, 212, 170, 0.06) 100%);
+    border: 1px solid rgba(78, 203, 113, 0.15);
+    border-radius: var(--radius-xl);
+    animation: slideUp 0.5s ease-out;
+}
+
+.totalLabel {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    display: block;
+}
+
+.totalValue {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--accent-income);
+}
+
+/* Section */
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sectionTitle {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+/* Sources Grid */
+.sourcesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 12px;
+}
+
+.sourceCard {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    position: relative;
+}
+
+.sourceCard:hover {
+    transform: translateY(-2px);
+}
+
+.sourceIcon {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.sourceInfo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.sourceName {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.sourceFreq {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.sourceAmount {
+    font-family: var(--font-display);
+    font-weight: 700;
+    color: var(--accent-income);
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.deleteBtn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 24px;
+    height: 24px;
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    opacity: 0;
+    transition: all var(--transition-fast);
+}
+
+.sourceCard:hover .deleteBtn {
+    opacity: 1;
+}
+
+.deleteBtn:hover {
+    background: rgba(255, 107, 107, 0.15);
+    color: var(--accent-expense);
+}
+
+/* Chart */
+.chartSection {
+    padding: 24px;
+}
+
+.chartSection:hover {
+    transform: none;
+}
+
+.barChart {
+    display: flex;
+    align-items: flex-end;
+    gap: 16px;
+    height: 180px;
+    margin-top: 16px;
+}
+
+.barItem {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    height: 100%;
+}
+
+.barWrapper {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+}
+
+.bar {
+    width: 100%;
+    border-radius: 6px 6px 0 0;
+    min-height: 4px;
+    background: linear-gradient(180deg, var(--accent-income), rgba(78, 203, 113, 0.3));
+    transition: height 0.8s ease;
+}
+
+.bar:hover {
+    filter: brightness(1.2);
+}
+
+.barLabel {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+}
+
+.barValue {
+    font-size: 0.68rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Transaction List */
+.listSection {
+    padding: 24px;
+}
+
+.listSection:hover {
+    transform: none;
+}
+
+.transactionList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.txItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: var(--radius-md);
+    transition: background var(--transition-fast);
+}
+
+.txItem:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.txIcon {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.txInfo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.txDesc {
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+
+.txCat {
+    font-size: 0.73rem;
+    color: var(--text-muted);
+}
+
+.txAmount {
+    font-family: var(--font-display);
+    font-weight: 700;
+    color: var(--accent-income);
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+/* Celebrate */
+.celebrateOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(8px);
+    animation: fadeIn 0.3s ease;
+    gap: 16px;
+}
+
+.celebrateOverlay p {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--accent-income);
+}
+
+@media (max-width: 768px) {
+    .pageHeader {
+        flex-direction: column;
+    }
+
+    .headerActions {
+        width: 100%;
+    }
+
+    .headerActions .btn {
+        flex: 1;
+    }
+
+    .totalCard {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .totalValue {
+        font-size: 1.5rem;
+    }
+}

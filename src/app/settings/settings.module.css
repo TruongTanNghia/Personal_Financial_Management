@@ -1,0 +1,207 @@
+.page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.pageHeader h1 {
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-top: 4px;
+}
+
+.section {
+    padding: 24px;
+}
+
+.section:hover {
+    transform: none;
+}
+
+.sectionTitle {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Profile */
+.profileCard {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.avatar {
+    flex-shrink: 0;
+}
+
+.profileInfo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Preferences */
+.prefGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+/* Notifications */
+.notifList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.notifItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.notifItem:last-child {
+    border-bottom: none;
+}
+
+.notifName {
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: block;
+}
+
+.notifDesc {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    display: block;
+    margin-top: 2px;
+}
+
+/* Toggle */
+.toggle {
+    width: 48px;
+    height: 26px;
+    border-radius: 13px;
+    padding: 3px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--border-subtle);
+    transition: all var(--transition-normal);
+    flex-shrink: 0;
+    position: relative;
+}
+
+.toggle.on {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.toggleThumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: white;
+    transition: transform var(--transition-normal);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.toggle.on .toggleThumb {
+    transform: translateX(22px);
+}
+
+/* Danger */
+.dangerSection {
+    border-color: rgba(255, 107, 107, 0.2) !important;
+}
+
+.dangerActions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.dangerActions:last-child {
+    border-bottom: none;
+}
+
+.dangerName {
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: block;
+    color: var(--accent-expense);
+}
+
+.dangerDesc {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    display: block;
+    margin-top: 2px;
+}
+
+/* Save */
+.saveBar {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* About */
+.aboutCard {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    background: linear-gradient(135deg, rgba(0, 212, 170, 0.06) 0%, rgba(108, 99, 255, 0.04) 100%);
+}
+
+.aboutCard:hover {
+    transform: none;
+}
+
+.aboutCard h4 {
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.aboutCard p {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+.credits {
+    margin-top: 8px;
+    font-size: 0.78rem !important;
+    color: var(--text-muted) !important;
+}
+
+@media (max-width: 768px) {
+    .profileCard {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .prefGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .dangerActions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .aboutCard {
+        flex-direction: column;
+        text-align: center;
+    }
+}

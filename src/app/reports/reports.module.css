@@ -1,0 +1,300 @@
+.page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.pageHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.pageHeader h1 {
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-top: 4px;
+}
+
+.summaryGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.summaryCard {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px;
+    animation: slideUp 0.5s ease-out backwards;
+}
+
+.summaryCard:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.summaryCard:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.summaryCard:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.summaryCard:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.summaryCard:hover {
+    transform: translateY(-3px);
+}
+
+.summaryIcon {
+    font-size: 2rem;
+}
+
+.summaryLabel {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.summaryValue {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.positive {
+    color: var(--accent-income);
+}
+
+.negative {
+    color: var(--accent-expense);
+}
+
+.sectionTitle {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.chartCard {
+    padding: 24px;
+}
+
+.chartCard:hover {
+    transform: none;
+}
+
+.compChart {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    height: 220px;
+}
+
+.compItem {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    height: 100%;
+}
+
+.compBars {
+    display: flex;
+    gap: 3px;
+    align-items: flex-end;
+    width: 100%;
+    height: 100%;
+}
+
+.compBar {
+    flex: 1;
+    border-radius: 4px 4px 0 0;
+    overflow: hidden;
+    min-height: 4px;
+    transition: height 0.8s ease;
+}
+
+.compBarIncome {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent-income), rgba(78, 203, 113, 0.3));
+}
+
+.compBarExpense {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent-expense), rgba(255, 107, 107, 0.3));
+}
+
+.compLabel {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.compNet {
+    font-size: 0.65rem;
+    font-weight: 700;
+}
+
+.chartLegend {
+    display: flex;
+    gap: 20px;
+    margin-top: 16px;
+    justify-content: center;
+}
+
+.chartLegend span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+}
+
+.legendIncome,
+.legendExpense {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+}
+
+.legendIncome {
+    background: var(--accent-income);
+}
+
+.legendExpense {
+    background: var(--accent-expense);
+}
+
+.categoriesRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.catCard {
+    padding: 24px;
+}
+
+.catCard:hover {
+    transform: none;
+}
+
+.catList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.catItem {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.catRank {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    width: 24px;
+}
+
+.catIcon {
+    font-size: 1.1rem;
+}
+
+.catName {
+    font-size: 0.85rem;
+    font-weight: 500;
+    width: 80px;
+}
+
+.catBar {
+    flex: 1;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.catFill {
+    height: 100%;
+    border-radius: var(--radius-full);
+    transition: width 0.8s ease;
+    animation: progressFill 1s ease;
+}
+
+.catAmount {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.82rem;
+    white-space: nowrap;
+    min-width: 100px;
+    text-align: right;
+}
+
+.insightCard {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    background: linear-gradient(135deg, rgba(0, 212, 170, 0.08) 0%, rgba(108, 99, 255, 0.06) 100%);
+}
+
+.insightCard:hover {
+    transform: none;
+}
+
+.insightText h4 {
+    font-size: 1rem;
+    margin-bottom: 6px;
+}
+
+.insightText p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 1200px) {
+    .summaryGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .summaryGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .categoriesRow {
+        grid-template-columns: 1fr;
+    }
+
+    .pageHeader {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .insightCard {
+        flex-direction: column;
+        text-align: center;
+    }
+}
